@@ -1,0 +1,8 @@
+order_id,order_date,customer_name,category,quantity,unit_price
+1001,2026-12-01,  Sara Khan ,electronics,2,150.00
+1002,2026-12-01,Ali Raza,  BOOKS ,3,20.50
+1003,2026-12-02,,electronics,1,300.00
+1004,2026-12-02,Usman Tariq,Home & Kitchen,4,-45.00
+1005,2026-12-03,Ayesha Malik,electronics,1,499.99
+1006,2026-12-03,Bilal Ahmed,books,2,15.00
+1007,2026-12-04,Zainab Noor,home & kitchen,1,85.00

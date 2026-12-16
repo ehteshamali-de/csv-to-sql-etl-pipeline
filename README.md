@@ -1,2 +1,11 @@
-# csv-to-sql-etl-pipeline
-End-to-end beginner Data Engineering ETL pipeline: ingests raw CSV sales data, validates &amp; quarantines bad rows, transforms fields, and loads into SQLite for SQL analytics.
+# CSV-to-SQL Sales ETL Pipeline
+
+An end-to-end beginner **Data Engineering** project demonstrating ingestion, data quality validation, transformation, SQLite warehouse loading, and SQL analytics using pure Python.
+
+## Architecture
+
+```text
+raw_orders.csv ──▶ Extract ──▶ Validate & Transform ──▶ Load (SQLite: fact_orders) ──▶ SQL Analytics
+                                      │
+                                      ▼
+                             rejected_orders.csv (Data Quality Quarantine)
